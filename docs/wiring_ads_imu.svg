@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="740" viewBox="0 0 940 740">
+  <rect width="940" height="740" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="24" y="38" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#111827">ADS_IMU dual I2C bus wiring</text>
+  <text x="24" y="58" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#57606a">Applies to: ADS_IMU/ADS_IMU.ino — ADS1115 on Wire (SDA 18 / SCL 19), MPU6050 on TwoWire(1) (SDA 21 / SCL 22)</text>
+
+  <!-- MPU6050 -->
+  <rect x="70" y="100" width="190" height="255" rx="10" fill="#f6f8fa" stroke="#24292f" stroke-width="2"/>
+  <text x="84" y="126" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#111827">MPU6050</text>
+  <text x="84" y="142" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#57606a">GY-521 breakout</text>
+  <text x="248" y="154" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">VCC</text>
+  <text x="248" y="189" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">GND</text>
+  <text x="248" y="254" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">SCL</text>
+  <text x="248" y="289" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">SDA</text>
+  <text x="248" y="324" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">AD0</text>
+
+  <!-- ESP32 -->
+  <rect x="375" y="100" width="190" height="230" rx="10" fill="#f6f8fa" stroke="#24292f" stroke-width="2"/>
+  <text x="470" y="126" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#111827">ESP32</text>
+  <text x="470" y="142" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#57606a">two hardware I2C buses</text>
+  <text x="387" y="154" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">3V3</text>
+  <text x="387" y="189" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">GND</text>
+  <text x="387" y="254" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">GPIO22</text>
+  <text x="387" y="289" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">GPIO21</text>
+  <text x="553" y="154" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">3V3</text>
+  <text x="553" y="189" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">GND</text>
+  <text x="553" y="254" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">GPIO19</text>
+  <text x="553" y="289" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">GPIO18</text>
+
+  <!-- ADS1115 -->
+  <rect x="680" y="100" width="190" height="290" rx="10" fill="#f6f8fa" stroke="#24292f" stroke-width="2"/>
+  <text x="694" y="126" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#111827">ADS1115</text>
+  <text x="694" y="142" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#57606a">16-bit I2C ADC breakout</text>
+  <text x="692" y="154" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">VDD</text>
+  <text x="692" y="189" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">GND</text>
+  <text x="692" y="254" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">SCL</text>
+  <text x="692" y="289" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">SDA</text>
+  <text x="692" y="324" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">A0</text>
+  <text x="692" y="359" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">ADDR</text>
+
+  <!-- Battery -->
+  <rect x="330" y="460" width="150" height="64" rx="10" fill="#f6f8fa" stroke="#24292f" stroke-width="2"/>
+  <text x="344" y="484" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#111827">Battery</text>
+  <text x="344" y="500" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#57606a">pack under test</text>
+  <text x="468" y="489" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">+</text>
+  <text x="468" y="517" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#111827">−</text>
+
+  <!-- Bus captions -->
+  <text x="317" y="217" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#57606a">bus 1 · TwoWire(1)</text>
+  <text x="622" y="217" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#57606a">bus 0 · Wire</text>
+
+  <!-- Wires: left bus (MPU6050) -->
+  <path d="M375,150 H260" stroke="#ea580c" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M375,185 H260" stroke="#111827" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M375,250 H260" stroke="#ca8a04" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M375,285 H260" stroke="#2563eb" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M260,320 H300 V360" stroke="#111827" stroke-width="3" fill="none" stroke-linejoin="round"/>
+
+  <!-- Wires: right bus (ADS1115) -->
+  <path d="M565,150 H680" stroke="#ea580c" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M565,185 H680" stroke="#111827" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M565,250 H680" stroke="#ca8a04" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M565,285 H680" stroke="#2563eb" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M680,355 H668 V395" stroke="#111827" stroke-width="3" fill="none" stroke-linejoin="round"/>
+
+  <!-- Divider chain -->
+  <path d="M480,485 H530" stroke="#dc2626" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M574,485 H620 V320 H680" stroke="#16a34a" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M620,485 V505" stroke="#16a34a" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M620,549 V565" stroke="#111827" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M480,513 H510 V565" stroke="#111827" stroke-width="3" fill="none" stroke-linejoin="round"/>
+
+  <!-- Resistors -->
+  <rect x="530" y="478" width="44" height="14" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <text x="552" y="470" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827">R1</text>
+  <rect x="613" y="505" width="14" height="44" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <text x="633" y="531" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827">R2</text>
+
+  <!-- Ground symbols -->
+  <path d="M288,364 h24 M292,370 h16 M296,376 h8" stroke="#111827" stroke-width="2" fill="none"/>
+  <path d="M656,399 h24 M660,405 h16 M664,411 h8" stroke="#111827" stroke-width="2" fill="none"/>
+  <path d="M608,569 h24 M612,575 h16 M616,581 h8" stroke="#111827" stroke-width="2" fill="none"/>
+  <path d="M498,569 h24 M502,575 h16 M506,581 h8" stroke="#111827" stroke-width="2" fill="none"/>
+
+  <!-- Wire labels: left bus -->
+  <text x="317" y="144" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#ea580c" paint-order="stroke" stroke="#ffffff" stroke-width="6">3V3</text>
+  <text x="317" y="179" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827" paint-order="stroke" stroke="#ffffff" stroke-width="6">GND</text>
+  <text x="317" y="244" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#ca8a04" paint-order="stroke" stroke="#ffffff" stroke-width="6">SCL · GPIO 22</text>
+  <text x="317" y="279" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2563eb" paint-order="stroke" stroke="#ffffff" stroke-width="6">SDA · GPIO 21</text>
+  <text x="300" y="400" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827" paint-order="stroke" stroke="#ffffff" stroke-width="6">GND · 0x68</text>
+
+  <!-- Wire labels: right bus -->
+  <text x="622" y="144" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#ea580c" paint-order="stroke" stroke="#ffffff" stroke-width="6">3V3</text>
+  <text x="622" y="179" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827" paint-order="stroke" stroke="#ffffff" stroke-width="6">GND</text>
+  <text x="622" y="244" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#ca8a04" paint-order="stroke" stroke="#ffffff" stroke-width="6">SCL · GPIO 19</text>
+  <text x="622" y="279" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2563eb" paint-order="stroke" stroke="#ffffff" stroke-width="6">SDA · GPIO 18</text>
+  <text x="668" y="427" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827" paint-order="stroke" stroke="#ffffff" stroke-width="6">GND · 0x48</text>
+
+  <!-- Wire labels: divider -->
+  <text x="505" y="479" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#dc2626" paint-order="stroke" stroke="#ffffff" stroke-width="6">BAT+</text>
+  <text x="650" y="314" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#16a34a" paint-order="stroke" stroke="#ffffff" stroke-width="6">A0</text>
+  <text x="597" y="479" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#16a34a" paint-order="stroke" stroke="#ffffff" stroke-width="6">tap</text>
+  <text x="620" y="605" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827" paint-order="stroke" stroke="#ffffff" stroke-width="6">GND</text>
+  <text x="510" y="605" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827" paint-order="stroke" stroke="#ffffff" stroke-width="6">GND</text>
+
+  <!-- Junction dot -->
+  <circle cx="620" cy="485" r="4" fill="#16a34a"/>
+
+  <!-- Pin dots -->
+  <circle cx="260" cy="150" r="4" fill="#24292f"/>
+  <circle cx="260" cy="185" r="4" fill="#24292f"/>
+  <circle cx="260" cy="250" r="4" fill="#24292f"/>
+  <circle cx="260" cy="285" r="4" fill="#24292f"/>
+  <circle cx="260" cy="320" r="4" fill="#24292f"/>
+  <circle cx="375" cy="150" r="4" fill="#24292f"/>
+  <circle cx="375" cy="185" r="4" fill="#24292f"/>
+  <circle cx="375" cy="250" r="4" fill="#24292f"/>
+  <circle cx="375" cy="285" r="4" fill="#24292f"/>
+  <circle cx="565" cy="150" r="4" fill="#24292f"/>
+  <circle cx="565" cy="185" r="4" fill="#24292f"/>
+  <circle cx="565" cy="250" r="4" fill="#24292f"/>
+  <circle cx="565" cy="285" r="4" fill="#24292f"/>
+  <circle cx="680" cy="150" r="4" fill="#24292f"/>
+  <circle cx="680" cy="185" r="4" fill="#24292f"/>
+  <circle cx="680" cy="250" r="4" fill="#24292f"/>
+  <circle cx="680" cy="285" r="4" fill="#24292f"/>
+  <circle cx="680" cy="320" r="4" fill="#24292f"/>
+  <circle cx="680" cy="355" r="4" fill="#24292f"/>
+  <circle cx="480" cy="485" r="4" fill="#24292f"/>
+  <circle cx="480" cy="513" r="4" fill="#24292f"/>
+
+  <!-- Callouts -->
+  <rect x="70" y="620" width="380" height="68" rx="6" fill="#fff8c5" stroke="#d4a72c"/>
+  <text x="84" y="642" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">Two independent hardware I2C buses — do not swap:</text>
+  <text x="84" y="660" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">ADS1115 on Wire (bus 0): SDA = GPIO 18, SCL = GPIO 19</text>
+  <text x="84" y="678" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">MPU6050 on TwoWire(1) (bus 1): SDA = GPIO 21, SCL = GPIO 22</text>
+
+  <rect x="490" y="620" width="380" height="68" rx="6" fill="#fff8c5" stroke="#d4a72c"/>
+  <text x="504" y="642" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">Divider tap (A0) must never exceed the ADS1115 supply</text>
+  <text x="504" y="660" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">+ 0.3 V (≈ 3.6 V at 3.3 V). Battery is measured through the</text>
+  <text x="504" y="678" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">R1 / R2 divider; values are entered over Serial at startup.</text>
+
+  <!-- Legend -->
+  <rect x="24" y="706" width="12" height="12" rx="2" fill="#dc2626"/>
+  <text x="42" y="716" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827">BAT+</text>
+  <rect x="116" y="706" width="12" height="12" rx="2" fill="#ea580c"/>
+  <text x="134" y="716" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827">3V3</text>
+  <rect x="202" y="706" width="12" height="12" rx="2" fill="#111827"/>
+  <text x="220" y="716" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827">GND</text>
+  <rect x="288" y="706" width="12" height="12" rx="2" fill="#ca8a04"/>
+  <text x="306" y="716" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827">SCL</text>
+  <rect x="374" y="706" width="12" height="12" rx="2" fill="#2563eb"/>
+  <text x="392" y="716" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827">SDA</text>
+  <rect x="460" y="706" width="12" height="12" rx="2" fill="#16a34a"/>
+  <text x="478" y="716" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#111827">A0 / divider tap</text>
+</svg>
