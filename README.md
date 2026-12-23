@@ -126,3 +126,8 @@ Wiring diagrams for this project are in docs/. Real build photos go in docs/phot
 - **Readings stuck at ~4.095 V** — input is at or above the ADC's full-scale range; your divider ratio is too small for the battery voltage.
 - **Readings are 0 or noisy** — confirm a common ground between the battery/divider, the ADS1115, and the ESP32.
 - **Wrong roll/pitch after moving the device** (`ADS_IMU`) — recalibration requires the sensor stationary and level; if bad offsets were saved, erase flash (or change the EEPROM flag) to force a fresh calibration.
+
+---
+
+Built by **Kassam Dakhlalah** - Robotics & AI Developer, Dubai UAE. 
+Portfolio: **[kassam-dakhlalah.com](https://kassam-dakhlalah.com)** | [CV](https://kassam-dakhlalah.com/assets/Kassam-Dakhlalah-CV.pdf)
