@@ -22,6 +22,22 @@ Each sketch lives in its own folder (required by the Arduino IDE, which compiles
 - MPU6050 accelerometer/gyroscope breakout (`ADS_IMU` only)
 - Optional: two resistors (R1, R2) for a battery voltage divider
 
+### Parts
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%"><img src="docs/components/esp32.jpg" width="250" alt="ESP32 dev board"><br><b>ESP32 dev board</b><br>Runs every sketch</td>
+    <td align="center" valign="top" width="33%"><img src="docs/components/ads1115.jpg" width="250" alt="ADS1115 breakout board"><br><b>ADS1115</b><br>16-bit ADC on the I2C bus</td>
+    <td align="center" valign="top" width="33%"><img src="docs/components/gy521.jpg" width="250" alt="GY-521 board with the MPU6050"><br><b>GY-521 (MPU6050)</b><br><code>ADS_IMU</code> only</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><img src="docs/components/resistors.jpg" width="250" alt="Through-hole resistors"><br><b>Resistors</b><br>R1 and R2 of the voltage divider</td>
+    <td align="center" valign="top" width="33%"><img src="docs/components/battery_holder.jpg" width="250" alt="AA battery holder"><br><b>Battery holder</b><br>The battery you want to measure</td>
+  </tr>
+</table>
+
+The photos show the type of part, not this exact build. Credits: [docs/CREDITS.md](docs/CREDITS.md).
+
 ## Wiring
 
 The sketches use different I2C pins — wire according to the sketch you flash:
@@ -37,7 +53,13 @@ The sketches use different I2C pins — wire according to the sketch you flash:
 | ADDR | GND (address 0x48) |
 | A0 | Voltage to measure |
 
-![ADS1115 to ESP32 (Simple_Code)](docs/wiring_simple.svg)
+**Wiring picture**
+
+![ADS1115 to ESP32 (Simple_Code)](docs/wiring_simple.png)
+
+**Schematic**
+
+![ADS1115 to ESP32 (Simple_Code), schematic](docs/schematic_simple.svg)
 
 ### `ADS1115_Viewer_v1` / `ADS1115_Viewer_v2`
 
@@ -50,7 +72,13 @@ The sketches use different I2C pins — wire according to the sketch you flash:
 | ADDR | GND (address 0x48) |
 | A0 | Divider tap (Battery + → R1 → **A0** → R2 → GND) |
 
-![ADS1115 battery viewer wiring](docs/wiring_viewer.svg)
+**Wiring picture**
+
+![ADS1115 battery viewer wiring](docs/wiring_viewer.png)
+
+**Schematic**
+
+![ADS1115 battery viewer wiring, schematic](docs/schematic_viewer.svg)
 
 ### `ADS_IMU`
 
@@ -66,7 +94,13 @@ The sketches use different I2C pins — wire according to the sketch you flash:
 | Both VDD/VCC | 3.3V |
 | Both GND | GND |
 
-![ADS_IMU dual I2C bus wiring](docs/wiring_ads_imu.svg)
+**Wiring picture**
+
+![ADS_IMU dual I2C bus wiring](docs/wiring_ads_imu.png)
+
+**Schematic**
+
+![ADS_IMU dual I2C bus wiring, schematic](docs/schematic_ads_imu.svg)
 
 > **Safety:** the ADS1115 input pins must never exceed its supply voltage by more than 0.3 V, regardless of the gain setting. When powered from 3.3 V, keep the divider tap below about 3.6 V — size R1/R2 accordingly for your maximum battery voltage.
 
@@ -112,7 +146,7 @@ All sketches here use `GAIN_ONE` and convert counts with `volts = counts × 4.09
 
 ## Photos
 
-Wiring diagrams for this project are in docs/. Real build photos go in docs/photos/.
+Wiring pictures, schematics and part photos are in `docs/`. Photos of the real build go in `docs/photos/`.
 
 <!-- Drop photos of your build into docs/photos/ and uncomment:
 ![Assembled build](docs/photos/build.jpg)
